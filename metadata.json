@@ -1,0 +1,6 @@
+{
+  "name": "Penyuluh KB",
+  "description": "Aplikasi pelaporan kegiatan dan jadwal harian untuk Penyuluh Keluarga Berencana (KB).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
